@@ -68,12 +68,18 @@ Preview: `http://<IP>:4173`
 
 Сборка как на GitHub Pages (base `/kanji-master/`):
 
-```bash
-# PowerShell
+```powershell
 $env:GITHUB_PAGES='1'; npm run build
 ```
 
-CI деплоит `dist/` на Pages через `.github/workflows/deploy-pages.yml`. SPA deep links (`/catalog/N5` и т.п.) обслуживаются копией `index.html` → `404.html`.
+Публикация: ветка `gh-pages` (корень сайта). Быстрый деплой с этой машины:
+
+```powershell
+powershell -File scripts/deploy-gh-pages.ps1
+```
+
+SPA deep links (`/catalog/N5` и т.п.) — копия `index.html` → `404.html` в `dist/`.  
+Файл `.github/workflows/deploy-pages.yml` готов для Actions (`actions/deploy-pages`); чтобы запушить workflow, нужен OAuth-scope `workflow` (`gh auth refresh -s workflow`), после чего можно переключить Pages на GitHub Actions.
 ### Windows Firewall (если iPad не видит сайт)
 
 При первом запуске Windows может спросить разрешение для Node.js — разрешите **частные сети**.
