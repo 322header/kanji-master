@@ -1,0 +1,275 @@
+/* Global Meowth FAB nav — only the FAB/menu capture events */
+
+.meowth-nav {
+  position: fixed;
+  z-index: 60;
+  bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.55rem;
+  pointer-events: none;
+}
+
+.meowth-nav[data-side='right'] {
+  right: max(0.75rem, env(safe-area-inset-right, 0px));
+  left: auto;
+  align-items: flex-end;
+}
+
+.meowth-nav[data-side='left'] {
+  left: max(0.75rem, env(safe-area-inset-left, 0px));
+  right: auto;
+  align-items: flex-start;
+}
+
+.meowth-nav-fab,
+.meowth-nav-menu,
+.meowth-nav-peek,
+.meowth-nav-tool {
+  pointer-events: auto;
+}
+
+.meowth-nav-fab {
+  width: 76px;
+  height: 76px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 252, 245, 0.92);
+  border: 1px solid rgba(28, 42, 36, 0.1);
+  box-shadow: 0 10px 28px rgba(28, 42, 36, 0.16);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.meowth-nav-fab img {
+  width: 64px;
+  height: auto;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  animation: meowth-nav-bounce 2.4s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+
+.meowth-nav-fab:hover {
+  box-shadow: 0 14px 32px rgba(28, 42, 36, 0.2);
+}
+
+.meowth-nav-fab:focus-visible {
+  outline: 3px solid var(--accent, #0f7a5f);
+  outline-offset: 3px;
+}
+
+.meowth-nav-menu {
+  min-width: 11.5rem;
+  max-width: min(16rem, calc(100vw - 2rem));
+  padding: 0.55rem;
+  border-radius: 16px;
+  background: rgba(255, 252, 245, 0.96);
+  border: 1px solid var(--line, rgba(28, 42, 36, 0.12));
+  box-shadow: 0 16px 36px rgba(28, 42, 36, 0.14);
+  animation: meowth-nav-pop 0.18s ease-out both;
+}
+
+.meowth-nav-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.meowth-nav-menu a {
+  display: block;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  color: var(--ink, #1c2a24);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.meowth-nav-menu a:hover,
+.meowth-nav-menu a:focus-visible {
+  background: var(--accent-soft, rgba(15, 122, 95, 0.12));
+  color: var(--accent-deep, #0a5a46);
+  outline: none;
+}
+
+.meowth-nav-tools {
+  display: flex;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line, rgba(28, 42, 36, 0.1));
+}
+
+.meowth-nav-tool {
+  flex: 1;
+  border: 0;
+  border-radius: 8px;
+  padding: 0.4rem 0.35rem;
+  background: transparent;
+  color: var(--ink-soft, #5a6b63);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.meowth-nav-tool:hover,
+.meowth-nav-tool:focus-visible {
+  background: rgba(28, 42, 36, 0.06);
+  outline: none;
+}
+
+/* ——— Docked peek: 90° CCW head, white circle, ears into the page ——— */
+
+.meowth-nav.is-docked .meowth-nav-fab {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.meowth-nav.is-docked .meowth-nav-menu {
+  display: none;
+}
+
+.meowth-nav-peek {
+  display: none;
+  position: relative;
+  /* 20% smaller than prior 88px circle */
+  width: 70px;
+  height: 70px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fffef9;
+  overflow: hidden;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  box-shadow: 0 8px 22px rgba(28, 42, 36, 0.18);
+}
+
+.meowth-nav.is-docked .meowth-nav-peek {
+  display: block;
+}
+
+.meowth-nav-peek-img {
+  position: absolute;
+  /* Pre-baked 90° rotation: ears point into the page */
+  height: 62px;
+  width: auto;
+  max-width: none;
+  top: 50%;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  transform: translateY(-50%);
+}
+
+/* Right edge: ~half circle off-screen; head (left of sprite) stays visible */
+.meowth-nav.is-docked[data-side='right'] {
+  right: 0;
+  left: auto;
+  bottom: max(4.5rem, calc(env(safe-area-inset-bottom, 0px) + 3.5rem));
+  width: 0;
+  height: 0;
+  overflow: visible;
+}
+
+.meowth-nav.is-docked[data-side='right'] .meowth-nav-peek {
+  position: fixed;
+  /* 10% further right vs half-tuck (−35px → −42px on 70px circle) */
+  right: -42px;
+  bottom: max(5.5rem, calc(env(safe-area-inset-bottom, 0px) + 4.5rem));
+}
+
+.meowth-nav[data-side='right'] .meowth-nav-peek-img {
+  /* head/ears are on the LEFT of the CCW-rotated PNG */
+  left: 1px;
+  animation: meowth-nav-peek-bob 2.5s ease-in-out infinite;
+}
+
+/* Left edge: CW-rotated asset; ears point right into the page */
+.meowth-nav.is-docked[data-side='left'] {
+  left: 0;
+  right: auto;
+  bottom: max(4.5rem, calc(env(safe-area-inset-bottom, 0px) + 3.5rem));
+  width: 0;
+  height: 0;
+  overflow: visible;
+}
+
+.meowth-nav.is-docked[data-side='left'] .meowth-nav-peek {
+  position: fixed;
+  left: -35px;
+  bottom: max(5.5rem, calc(env(safe-area-inset-bottom, 0px) + 4.5rem));
+}
+
+.meowth-nav[data-side='left'] .meowth-nav-peek-img {
+  right: 1px;
+  left: auto;
+  animation: meowth-nav-peek-bob 2.5s ease-in-out infinite;
+}
+
+.meowth-nav-peek:focus-visible {
+  outline: 3px solid var(--accent, #0f7a5f);
+  outline-offset: 2px;
+}
+
+@keyframes meowth-nav-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes meowth-nav-peek-bob {
+  0%,
+  100% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(calc(-50% - 2px));
+  }
+}
+
+@keyframes meowth-nav-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meowth-nav-fab img,
+  .meowth-nav-menu,
+  .meowth-nav-peek-img {
+    animation: none;
+  }
+
+  .meowth-nav-peek-img {
+    transform: translateY(-50%);
+  }
+}

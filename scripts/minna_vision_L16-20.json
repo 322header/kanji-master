@@ -1,0 +1,789 @@
+{
+  "lessons": [
+    {
+      "lesson": 16,
+      "words": [
+        {
+          "reading": "のります",
+          "kanjiForm": "乗ります",
+          "meaningRu": "ехать, садиться (о транспорте)"
+        },
+        {
+          "reading": "[でんしゃに～]",
+          "kanjiForm": "[電車に～]",
+          "meaningRu": "[на поезде], [на поезд]"
+        },
+        {
+          "reading": "おります",
+          "kanjiForm": "降ります",
+          "meaningRu": "выходить, сходить (о транспорте)"
+        },
+        {
+          "reading": "[でんしゃを～]",
+          "kanjiForm": "[電車を～]",
+          "meaningRu": "[из/с поезда]"
+        },
+        {
+          "reading": "のりかえます",
+          "kanjiForm": "乗り換えます",
+          "meaningRu": "делать пересадку (на транспорте)"
+        },
+        {
+          "reading": "あびます",
+          "kanjiForm": "浴びます",
+          "meaningRu": "обливаться, быть облитым"
+        },
+        {
+          "reading": "[シャワーを～]",
+          "kanjiForm": "",
+          "meaningRu": "принимать [душ]"
+        },
+        {
+          "reading": "いれます",
+          "kanjiForm": "入れます",
+          "meaningRu": "вкладывать, вставлять, опускать"
+        },
+        {
+          "reading": "だします",
+          "kanjiForm": "出します",
+          "meaningRu": "представлять, подавать (доклад); отправлять (письмо); доставать (из портфеля)"
+        },
+        {
+          "reading": "おろします",
+          "kanjiForm": "下ろします",
+          "meaningRu": "снимать, опускать"
+        },
+        {
+          "reading": "[おかねを～]",
+          "kanjiForm": "[お金を～]",
+          "meaningRu": "[деньги с банковского счёта]"
+        },
+        {
+          "reading": "はいります",
+          "kanjiForm": "入ります",
+          "meaningRu": "входить, поступать"
+        },
+        {
+          "reading": "[だいがくに～]",
+          "kanjiForm": "[大学に～]",
+          "meaningRu": "поступить [в университет]"
+        },
+        {
+          "reading": "でます",
+          "kanjiForm": "出ます",
+          "meaningRu": "выходить, появляться"
+        },
+        {
+          "reading": "[だいがくを～]",
+          "kanjiForm": "[大学を～]",
+          "meaningRu": "окончить [университет]"
+        },
+        {
+          "reading": "おします",
+          "kanjiForm": "押します",
+          "meaningRu": "толкать, жать, теснить"
+        },
+        {
+          "reading": "のみます",
+          "kanjiForm": "飲みます",
+          "meaningRu": "пить алкогольные напитки"
+        },
+        {
+          "reading": "はじめます",
+          "kanjiForm": "始めます",
+          "meaningRu": "начинать"
+        },
+        {
+          "reading": "けんがくします",
+          "kanjiForm": "見学します",
+          "meaningRu": "посещать, осматривать"
+        },
+        {
+          "reading": "でんわします",
+          "kanjiForm": "電話します",
+          "meaningRu": "звонить по телефону"
+        },
+        {
+          "reading": "わかい",
+          "kanjiForm": "若い",
+          "meaningRu": "молодой"
+        },
+        {
+          "reading": "ながい",
+          "kanjiForm": "長い",
+          "meaningRu": "длинный"
+        },
+        {
+          "reading": "みじかい",
+          "kanjiForm": "短い",
+          "meaningRu": "короткий"
+        },
+        {
+          "reading": "あかるい",
+          "kanjiForm": "明るい",
+          "meaningRu": "светлый (есть свет)"
+        },
+        {
+          "reading": "くらい",
+          "kanjiForm": "暗い",
+          "meaningRu": "тёмный (нет света)"
+        },
+        {
+          "reading": "からだ*",
+          "kanjiForm": "体",
+          "meaningRu": "тело"
+        },
+        {
+          "reading": "あたま",
+          "kanjiForm": "頭",
+          "meaningRu": "голова"
+        },
+        {
+          "reading": "かみ",
+          "kanjiForm": "髪",
+          "meaningRu": "волосы"
+        },
+        {
+          "reading": "かお*",
+          "kanjiForm": "顔",
+          "meaningRu": "лицо"
+        },
+        {
+          "reading": "め",
+          "kanjiForm": "目",
+          "meaningRu": "глаз, глаза"
+        },
+        {
+          "reading": "みみ*",
+          "kanjiForm": "耳",
+          "meaningRu": "ухо, уши"
+        },
+        {
+          "reading": "はな*",
+          "kanjiForm": "鼻",
+          "meaningRu": "нос"
+        },
+        {
+          "reading": "くち*",
+          "kanjiForm": "口",
+          "meaningRu": "рот"
+        },
+        {
+          "reading": "は*",
+          "kanjiForm": "歯",
+          "meaningRu": "зуб, зубы"
+        },
+        {
+          "reading": "おなか*",
+          "kanjiForm": "",
+          "meaningRu": "живот"
+        },
+        {
+          "reading": "あし*",
+          "kanjiForm": "足",
+          "meaningRu": "нога, ноги (от ступни до паха)"
+        },
+        {
+          "reading": "せ",
+          "kanjiForm": "背",
+          "meaningRu": "спина"
+        },
+        {
+          "reading": "サービス",
+          "kanjiForm": "",
+          "meaningRu": "обслуживание, сервис"
+        },
+        {
+          "reading": "ジョギング",
+          "kanjiForm": "",
+          "meaningRu": "спортивный бег (～を します бегать, заниматься бегом)"
+        },
+        {
+          "reading": "シャワー",
+          "kanjiForm": "",
+          "meaningRu": "душ"
+        },
+        {
+          "reading": "みどり",
+          "kanjiForm": "緑",
+          "meaningRu": "зелёный, зелень (зелёный город и т.п.)"
+        },
+        {
+          "reading": "[お]てら",
+          "kanjiForm": "[お]寺",
+          "meaningRu": "буддистский храм"
+        },
+        {
+          "reading": "じんじゃ",
+          "kanjiForm": "神社",
+          "meaningRu": "синтоистский храм"
+        },
+        {
+          "reading": "－ばん",
+          "kanjiForm": "－番",
+          "meaningRu": "номер － (№ 3, № 4 и т.д.)"
+        },
+        {
+          "reading": "どうやって",
+          "kanjiForm": "",
+          "meaningRu": "как, каким образом"
+        },
+        {
+          "reading": "どの ～",
+          "kanjiForm": "",
+          "meaningRu": "который, какой из ～ (при выборе из трёх и более)"
+        },
+        {
+          "reading": "どれ",
+          "kanjiForm": "",
+          "meaningRu": "который? какой? (из трёх и более предметов)"
+        },
+        {
+          "reading": "JR",
+          "kanjiForm": "",
+          "meaningRu": "название железнодорожной компании «Japan Railway»"
+        },
+        {
+          "reading": "ゆきまつり",
+          "kanjiForm": "雪祭り",
+          "meaningRu": "Снежный фестиваль"
+        },
+        {
+          "reading": "バンドン",
+          "kanjiForm": "",
+          "meaningRu": "Бандунг (город в Индонезии)"
+        },
+        {
+          "reading": "フランケン",
+          "kanjiForm": "",
+          "meaningRu": "Франкен (город в Германии)"
+        },
+        {
+          "reading": "ベラクルス",
+          "kanjiForm": "",
+          "meaningRu": "Велакруз (город в Мексике)"
+        },
+        {
+          "reading": "うめだ",
+          "kanjiForm": "梅田",
+          "meaningRu": "название района в центре г. Осака"
+        },
+        {
+          "reading": "だいがくまえ",
+          "kanjiForm": "大学前",
+          "meaningRu": "название вымышленной автобусной остановки"
+        }
+      ]
+    },
+    {
+      "lesson": 17,
+      "words": [
+        {
+          "reading": "おぼえます",
+          "kanjiForm": "覚えます",
+          "meaningRu": "помнить, запоминать"
+        },
+        {
+          "reading": "わすれます",
+          "kanjiForm": "忘れます",
+          "meaningRu": "забывать (имя, зонт в поезде и т.д.)"
+        },
+        {
+          "reading": "なくします",
+          "kanjiForm": "",
+          "meaningRu": "терять"
+        },
+        {
+          "reading": "はらいます",
+          "kanjiForm": "払います",
+          "meaningRu": "платить (деньги)"
+        },
+        {
+          "reading": "かえします",
+          "kanjiForm": "返します",
+          "meaningRu": "возвращать"
+        },
+        {
+          "reading": "でかけます",
+          "kanjiForm": "出かけます",
+          "meaningRu": "выходить, отправляться (из дома куда-либо)"
+        },
+        {
+          "reading": "ぬぎます",
+          "kanjiForm": "脱ぎます",
+          "meaningRu": "снимать (одежду, обувь)"
+        },
+        {
+          "reading": "もっていきます",
+          "kanjiForm": "持って 行きます",
+          "meaningRu": "уносить"
+        },
+        {
+          "reading": "もってきます",
+          "kanjiForm": "持って 来ます",
+          "meaningRu": "приносить"
+        },
+        {
+          "reading": "しんぱいします",
+          "kanjiForm": "心配します",
+          "meaningRu": "волноваться, беспокоиться"
+        },
+        {
+          "reading": "ざんぎょうします",
+          "kanjiForm": "残業します",
+          "meaningRu": "работать сверхурочно"
+        },
+        {
+          "reading": "しゅっちょうします",
+          "kanjiForm": "出張します",
+          "meaningRu": "уезжать в командировку, быть в командировке"
+        },
+        {
+          "reading": "のみます",
+          "kanjiForm": "飲みます",
+          "meaningRu": "пить"
+        },
+        {
+          "reading": "[くすりを～]",
+          "kanjiForm": "[薬を～]",
+          "meaningRu": "принимать [лекарство]"
+        },
+        {
+          "reading": "はいります [おふろに～]",
+          "kanjiForm": "入ります",
+          "meaningRu": "принимать [ванну]"
+        },
+        {
+          "reading": "たいせつ[な]",
+          "kanjiForm": "大切[な]",
+          "meaningRu": "важный, серьёзный, ценный, требующий бережного отношения"
+        },
+        {
+          "reading": "だいじょうぶ[な]",
+          "kanjiForm": "大丈夫[な]",
+          "meaningRu": "все в порядке, ничего"
+        },
+        {
+          "reading": "あぶない",
+          "kanjiForm": "危ない",
+          "meaningRu": "опасный"
+        },
+        {
+          "reading": "きんえん",
+          "kanjiForm": "禁煙",
+          "meaningRu": "Не курить!"
+        },
+        {
+          "reading": "[けんこう] ほけんしょう",
+          "kanjiForm": "[健康]保険証",
+          "meaningRu": "свидетельство о медицинском страховании"
+        },
+        {
+          "reading": "ねつ",
+          "kanjiForm": "熱",
+          "meaningRu": "жар, повышенная температура"
+        },
+        {
+          "reading": "びょうき",
+          "kanjiForm": "病気",
+          "meaningRu": "болезнь"
+        },
+        {
+          "reading": "くすり",
+          "kanjiForm": "薬",
+          "meaningRu": "лекарство"
+        },
+        {
+          "reading": "[お]ふろ",
+          "kanjiForm": "",
+          "meaningRu": "ванна"
+        },
+        {
+          "reading": "うわぎ",
+          "kanjiForm": "上着",
+          "meaningRu": "пиджак, жакет"
+        },
+        {
+          "reading": "したぎ",
+          "kanjiForm": "下着",
+          "meaningRu": "нижнее бельё"
+        },
+        {
+          "reading": "２、３にち",
+          "kanjiForm": "２、３日",
+          "meaningRu": "2-3 дня (иногда переводится «несколько дней»)"
+        },
+        {
+          "reading": "２、３～",
+          "kanjiForm": "",
+          "meaningRu": "немного ～ (～ — счётный суффикс)"
+        },
+        {
+          "reading": "～までに",
+          "kanjiForm": "",
+          "meaningRu": "до (при обозначении крайнего срока, предела во времени)"
+        },
+        {
+          "reading": "ですから",
+          "kanjiForm": "",
+          "meaningRu": "поэтому"
+        }
+      ]
+    },
+    {
+      "lesson": 18,
+      "words": [
+        {
+          "reading": "できます",
+          "kanjiForm": "",
+          "meaningRu": "быть в состоянии, мочь, уметь"
+        },
+        {
+          "reading": "あらいます",
+          "kanjiForm": "洗います",
+          "meaningRu": "мыть, стирать"
+        },
+        {
+          "reading": "ひきます",
+          "kanjiForm": "弾きます",
+          "meaningRu": "играть (на музыкальных инструментах)"
+        },
+        {
+          "reading": "うたいます",
+          "kanjiForm": "歌います",
+          "meaningRu": "петь"
+        },
+        {
+          "reading": "あつめます",
+          "kanjiForm": "集めます",
+          "meaningRu": "собирать, коллекционировать"
+        },
+        {
+          "reading": "すてます",
+          "kanjiForm": "捨てます",
+          "meaningRu": "выбрасывать"
+        },
+        {
+          "reading": "かえます",
+          "kanjiForm": "換えます",
+          "meaningRu": "менять, обменивать"
+        },
+        {
+          "reading": "うんてんします",
+          "kanjiForm": "運転します",
+          "meaningRu": "водить машину (и др. транспорт)"
+        },
+        {
+          "reading": "よやくします",
+          "kanjiForm": "予約します",
+          "meaningRu": "заказывать, бронировать"
+        },
+        {
+          "reading": "ピアノ",
+          "kanjiForm": "",
+          "meaningRu": "пианино, рояль"
+        },
+        {
+          "reading": "－メートル",
+          "kanjiForm": "",
+          "meaningRu": "－ метров"
+        },
+        {
+          "reading": "げんきん",
+          "kanjiForm": "現金",
+          "meaningRu": "наличные деньги"
+        },
+        {
+          "reading": "しゅみ",
+          "kanjiForm": "趣味",
+          "meaningRu": "увлечение, хобби"
+        },
+        {
+          "reading": "にっき",
+          "kanjiForm": "日記",
+          "meaningRu": "дневник"
+        },
+        {
+          "reading": "おいのり",
+          "kanjiForm": "お祈り",
+          "meaningRu": "молитва (～を します молиться)"
+        },
+        {
+          "reading": "かちょう",
+          "kanjiForm": "課長",
+          "meaningRu": "начальник отдела"
+        },
+        {
+          "reading": "ぶちょう",
+          "kanjiForm": "部長",
+          "meaningRu": "начальник департамента"
+        },
+        {
+          "reading": "しゃちょう*",
+          "kanjiForm": "社長",
+          "meaningRu": "президент компании"
+        },
+        {
+          "reading": "どうぶつ",
+          "kanjiForm": "動物",
+          "meaningRu": "животное"
+        },
+        {
+          "reading": "うま",
+          "kanjiForm": "馬",
+          "meaningRu": "лошадь"
+        },
+        {
+          "reading": "インターネット",
+          "kanjiForm": "",
+          "meaningRu": "Интернет"
+        },
+        {
+          "reading": "ふるさと",
+          "kanjiForm": "故郷",
+          "meaningRu": "«Фурусато» — название песни, по-русски значит «Родной город»"
+        },
+        {
+          "reading": "ビートルズ",
+          "kanjiForm": "",
+          "meaningRu": "группа «Битлз»"
+        },
+        {
+          "reading": "あきはばら",
+          "kanjiForm": "秋葉原",
+          "meaningRu": "название района в Токио"
+        }
+      ]
+    },
+    {
+      "lesson": 19,
+      "words": [
+        {
+          "reading": "のぼります",
+          "kanjiForm": "登ります、上ります",
+          "meaningRu": "подниматься, взбираться, восходить"
+        },
+        {
+          "reading": "とまります",
+          "kanjiForm": "泊まります",
+          "meaningRu": "останавливаться на ночь, ночевать"
+        },
+        {
+          "reading": "[ホテルに～]",
+          "kanjiForm": "",
+          "meaningRu": "останавливаться [в гостинице]"
+        },
+        {
+          "reading": "そうじします",
+          "kanjiForm": "掃除します",
+          "meaningRu": "делать уборку, убирать (комнату)"
+        },
+        {
+          "reading": "せんたくします",
+          "kanjiForm": "洗濯します",
+          "meaningRu": "стирать (одежду, бельё)"
+        },
+        {
+          "reading": "なります",
+          "kanjiForm": "",
+          "meaningRu": "становиться (большим); наступить (о временах года)"
+        },
+        {
+          "reading": "ねむい",
+          "kanjiForm": "眠い",
+          "meaningRu": "сонный"
+        },
+        {
+          "reading": "つよい",
+          "kanjiForm": "強い",
+          "meaningRu": "сильный"
+        },
+        {
+          "reading": "よわい*",
+          "kanjiForm": "弱い",
+          "meaningRu": "слабый"
+        },
+        {
+          "reading": "れんしゅう",
+          "kanjiForm": "練習",
+          "meaningRu": "упражнение (～[を] します заниматься, упражняться)"
+        },
+        {
+          "reading": "ゴルフ",
+          "kanjiForm": "",
+          "meaningRu": "гольф (～を します играть в гольф)"
+        },
+        {
+          "reading": "すもう",
+          "kanjiForm": "相撲",
+          "meaningRu": "борьба сумо (～を します заниматься сумо)"
+        },
+        {
+          "reading": "おちゃ",
+          "kanjiForm": "お茶",
+          "meaningRu": "чайная церемония"
+        },
+        {
+          "reading": "ひ",
+          "kanjiForm": "日",
+          "meaningRu": "день, дата"
+        },
+        {
+          "reading": "ちょうし",
+          "kanjiForm": "調子",
+          "meaningRu": "состояние, настроение"
+        },
+        {
+          "reading": "いちど",
+          "kanjiForm": "一度",
+          "meaningRu": "один раз, однажды"
+        },
+        {
+          "reading": "いちども",
+          "kanjiForm": "一度も",
+          "meaningRu": "ни разу, никогда (с отрицанием)"
+        },
+        {
+          "reading": "だんだん",
+          "kanjiForm": "",
+          "meaningRu": "постепенно"
+        },
+        {
+          "reading": "もうすぐ",
+          "kanjiForm": "",
+          "meaningRu": "скоро"
+        },
+        {
+          "reading": "おかげさまで",
+          "kanjiForm": "",
+          "meaningRu": "Спасибо за заботу. (Дословно «Благодаря вашей заботе», — употребляется при выражении благодарности за оказанную помощь или проявленное сочувствие.)"
+        },
+        {
+          "reading": "でも",
+          "kanjiForm": "",
+          "meaningRu": "но"
+        },
+        {
+          "reading": "とうきょう スカイツリー",
+          "kanjiForm": "東京 スカイツリー",
+          "meaningRu": "Токио Скай Три (Tokyo Sky Tree) — новая телевизионная башня в Токио"
+        },
+        {
+          "reading": "かつしか ほくさい",
+          "kanjiForm": "葛飾 北斎",
+          "meaningRu": "Кацусика Хокусай (1760–1849) — известный художник эпохи Эдо, выдающийся мастер гравюры Укиёэ"
+        }
+      ]
+    },
+    {
+      "lesson": 20,
+      "words": [
+        {
+          "reading": "いります",
+          "kanjiForm": "要ります",
+          "meaningRu": "быть нужным, требоваться"
+        },
+        {
+          "reading": "[ビザが～]",
+          "kanjiForm": "",
+          "meaningRu": "требуется [виза]"
+        },
+        {
+          "reading": "しらべます",
+          "kanjiForm": "調べます",
+          "meaningRu": "узнавать, изучать, расследовать, проверять"
+        },
+        {
+          "reading": "しゅうりします",
+          "kanjiForm": "修理します",
+          "meaningRu": "исправлять, чинить, ремонтировать"
+        },
+        {
+          "reading": "ぼく",
+          "kanjiForm": "僕",
+          "meaningRu": "я (употребляемый мужчинами разговорный эквивалент わたし)"
+        },
+        {
+          "reading": "きみ*",
+          "kanjiForm": "君",
+          "meaningRu": "ты (употребляемый мужчинами разговорный эквивалент あなた)"
+        },
+        {
+          "reading": "～くん",
+          "kanjiForm": "～君",
+          "meaningRu": "дружочек, товарищ, г-н (эквивалент суффикса ～さん. Суффикс ～くん используется только с именами или фамилиями мальчиков, молодых людей или по отношению к младшим по возрасту и положению мужчинам в мужской речи.)"
+        },
+        {
+          "reading": "うん",
+          "kanjiForm": "",
+          "meaningRu": "да, ага (разговорный эквивалент はい)"
+        },
+        {
+          "reading": "ううん",
+          "kanjiForm": "",
+          "meaningRu": "нет (разговорный эквивалент いいえ)"
+        },
+        {
+          "reading": "ことば",
+          "kanjiForm": "",
+          "meaningRu": "слово, язык (японский, русский и т.п.)"
+        },
+        {
+          "reading": "きもの",
+          "kanjiForm": "着物",
+          "meaningRu": "кимоно"
+        },
+        {
+          "reading": "ビザ",
+          "kanjiForm": "",
+          "meaningRu": "виза"
+        },
+        {
+          "reading": "はじめ",
+          "kanjiForm": "初め",
+          "meaningRu": "начало"
+        },
+        {
+          "reading": "おわり",
+          "kanjiForm": "終わり",
+          "meaningRu": "конец"
+        },
+        {
+          "reading": "こっち*",
+          "kanjiForm": "",
+          "meaningRu": "здесь; сюда (разговорный эквивалент указательного местоимения こちら)"
+        },
+        {
+          "reading": "そっち",
+          "kanjiForm": "",
+          "meaningRu": "здесь, там; туда (разговорный эквивалент указательного местоимения そちら)"
+        },
+        {
+          "reading": "あっち*",
+          "kanjiForm": "",
+          "meaningRu": "там; туда (разговорный эквивалент указательного местоимения あちら)"
+        },
+        {
+          "reading": "どっち",
+          "kanjiForm": "",
+          "meaningRu": "какой, который (из двух), где, куда (разговорный эквивалент вопросительного местоимения どちら)"
+        },
+        {
+          "reading": "みんなで",
+          "kanjiForm": "",
+          "meaningRu": "все вместе (только в речи о людях)"
+        },
+        {
+          "reading": "～けど",
+          "kanjiForm": "",
+          "meaningRu": "～, но (разговорный эквивалент противительной частицы が)"
+        },
+        {
+          "reading": "おなかが いっぱいです",
+          "kanjiForm": "",
+          "meaningRu": "быть сытым (дословно: полный живот)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "lessons": [
+    {
+      "lesson": 21,
+      "words": [
+        {
+          "reading": "おもいます",
+          "kanjiForm": "思います",
+          "meaningRu": "думать, считать, полагать"
+        },
+        {
+          "reading": "いいます",
+          "kanjiForm": "言います",
+          "meaningRu": "говорить, сказать"
+        },
+        {
+          "reading": "かちます",
+          "kanjiForm": "勝ちます",
+          "meaningRu": "побеждать"
+        },
+        {
+          "reading": "まけます*",
+          "kanjiForm": "負けます",
+          "meaningRu": "проигрывать, терпеть поражение"
+        },
+        {
+          "reading": "あります",
+          "kanjiForm": "",
+          "meaningRu": "быть, иметь место, состояться"
+        },
+        {
+          "reading": "[おまつりが～]",
+          "kanjiForm": "[お祭りが～]",
+          "meaningRu": "проводится [праздник]"
+        },
+        {
+          "reading": "やくに たちます",
+          "kanjiForm": "役に 立ちます",
+          "meaningRu": "пригодиться, быть полезным"
+        },
+        {
+          "reading": "うごきます",
+          "kanjiForm": "動きます",
+          "meaningRu": "работать, функционировать"
+        },
+        {
+          "reading": "やめます",
+          "kanjiForm": "",
+          "meaningRu": "закончить, перестать, прекратить"
+        },
+        {
+          "reading": "[かいしゃを～]",
+          "kanjiForm": "[会社を～]",
+          "meaningRu": "бросить [работу в компании]"
+        },
+        {
+          "reading": "きを つけます",
+          "kanjiForm": "気を つけます",
+          "meaningRu": "быть внимательным, осторожным"
+        },
+        {
+          "reading": "りゅうがくします",
+          "kanjiForm": "留学します",
+          "meaningRu": "учиться за границей"
+        },
+        {
+          "reading": "むだ [な]",
+          "kanjiForm": "",
+          "meaningRu": "ненужный, излишний, тщетный"
+        },
+        {
+          "reading": "ふべん [な]",
+          "kanjiForm": "不便 [な]",
+          "meaningRu": "неудобный"
+        },
+        {
+          "reading": "すごい",
+          "kanjiForm": "",
+          "meaningRu": "Отлично! Ужасно! Вот это да! (выражение удивления или восхищения, используется как в положительном, так и в отрицательном смысле)"
+        },
+        {
+          "reading": "ほんとう",
+          "kanjiForm": "",
+          "meaningRu": "правда"
+        },
+        {
+          "reading": "うそ*",
+          "kanjiForm": "",
+          "meaningRu": "ложь"
+        },
+        {
+          "reading": "じどうしゃ",
+          "kanjiForm": "自動車",
+          "meaningRu": "машина, автомобиль"
+        },
+        {
+          "reading": "こうつう",
+          "kanjiForm": "交通",
+          "meaningRu": "транспорт, дорожное движение"
+        },
+        {
+          "reading": "ぶっか",
+          "kanjiForm": "物価",
+          "meaningRu": "цены (на потребительские товары)"
+        },
+        {
+          "reading": "ほうそう",
+          "kanjiForm": "放送",
+          "meaningRu": "радио-, теле- -передача, -вещание"
+        },
+        {
+          "reading": "ニュース",
+          "kanjiForm": "",
+          "meaningRu": "новости"
+        },
+        {
+          "reading": "アニメ",
+          "kanjiForm": "",
+          "meaningRu": "анимация (японские мультипликационные фильмы, аниме)"
+        },
+        {
+          "reading": "マンガ",
+          "kanjiForm": "",
+          "meaningRu": "комиксы, манга"
+        },
+        {
+          "reading": "デザイン",
+          "kanjiForm": "",
+          "meaningRu": "дизайн"
+        },
+        {
+          "reading": "ゆめ",
+          "kanjiForm": "夢",
+          "meaningRu": "мечта; сон"
+        },
+        {
+          "reading": "てんさい",
+          "kanjiForm": "天才",
+          "meaningRu": "гений, исключительно одаренный человек; талант, гениальность"
+        },
+        {
+          "reading": "しあい",
+          "kanjiForm": "試合",
+          "meaningRu": "матч, игра (~を します играть (в футбол и т.п.))"
+        },
+        {
+          "reading": "いけん",
+          "kanjiForm": "意見",
+          "meaningRu": "мнение"
+        },
+        {
+          "reading": "はなし",
+          "kanjiForm": "話",
+          "meaningRu": "разговор, речь, рассказ (~を します говорить, рассказывать)"
+        },
+        {
+          "reading": "ちきゅう",
+          "kanjiForm": "地球",
+          "meaningRu": "Земля (планета солнечной системы)"
+        },
+        {
+          "reading": "つき",
+          "kanjiForm": "月",
+          "meaningRu": "Луна"
+        },
+        {
+          "reading": "さいきん",
+          "kanjiForm": "最近",
+          "meaningRu": "недавно, последнее время"
+        },
+        {
+          "reading": "たぶん",
+          "kanjiForm": "",
+          "meaningRu": "наверное, может быть"
+        },
+        {
+          "reading": "きっと",
+          "kanjiForm": "",
+          "meaningRu": "непременно, обязательно, наверняка"
+        },
+        {
+          "reading": "ほんとうに",
+          "kanjiForm": "",
+          "meaningRu": "действительно, на самом деле"
+        },
+        {
+          "reading": "そんなに",
+          "kanjiForm": "",
+          "meaningRu": "так (часто с отрицанием)"
+        },
+        {
+          "reading": "～に ついて",
+          "kanjiForm": "",
+          "meaningRu": "о ～, про ～"
+        },
+        {
+          "reading": "アインシュタイン",
+          "kanjiForm": "",
+          "meaningRu": "Альберт Эйнштейн (1879 – 1955)"
+        },
+        {
+          "reading": "ガガーリン",
+          "kanjiForm": "",
+          "meaningRu": "Юрий Алексеевич Гагарин (1934 – 1968)"
+        },
+        {
+          "reading": "ガリレオ",
+          "kanjiForm": "",
+          "meaningRu": "Галилео Галилей (1564 – 1642)"
+        },
+        {
+          "reading": "キングぼくし",
+          "kanjiForm": "キング牧師",
+          "meaningRu": "Мартин Лютер Кинг (1929 – 1968)"
+        },
+        {
+          "reading": "フランクリン",
+          "kanjiForm": "",
+          "meaningRu": "Бенджамин Франклин (1706 – 1790)"
+        },
+        {
+          "reading": "かぐやひめ",
+          "kanjiForm": "かぐや姫",
+          "meaningRu": "принцесса Кагуя (Кагуя-химэ) – героиня японской народной сказки «Повесть о старике Такэтори»"
+        },
+        {
+          "reading": "てんじんまつり",
+          "kanjiForm": "天神祭",
+          "meaningRu": "праздник Тэндзин (известный храмовый праздник в Осаке)"
+        },
+        {
+          "reading": "よしのやま",
+          "kanjiForm": "吉野山",
+          "meaningRu": "гора Ёсино (находится в префектуре Нара)"
+        },
+        {
+          "reading": "カンガルー",
+          "kanjiForm": "",
+          "meaningRu": "кенгуру"
+        },
+        {
+          "reading": "キャプテン・クック",
+          "kanjiForm": "",
+          "meaningRu": "Капитан Джеймс Кук (1728 – 1779)"
+        },
+        {
+          "reading": "ヨーネン",
+          "kanjiForm": "",
+          "meaningRu": "вымышленное название компании"
+        }
+      ]
+    },
+    {
+      "lesson": 22,
+      "words": [
+        {
+          "reading": "きます",
+          "kanjiForm": "着ます",
+          "meaningRu": "надевать (одежду на верхнюю часть тела)"
+        },
+        {
+          "reading": "はきます",
+          "kanjiForm": "",
+          "meaningRu": "надевать (одежду на нижнюю часть тела, а также обувь)"
+        },
+        {
+          "reading": "かぶります",
+          "kanjiForm": "",
+          "meaningRu": "надевать (головной убор)"
+        },
+        {
+          "reading": "かけます [めがねを～]",
+          "kanjiForm": "[眼鏡を～]",
+          "meaningRu": "надевать, навешивать [очки]"
+        },
+        {
+          "reading": "します [ネクタイを～]",
+          "kanjiForm": "",
+          "meaningRu": "прикалывать, повязывать [галстук]"
+        },
+        {
+          "reading": "うまれます",
+          "kanjiForm": "生まれます",
+          "meaningRu": "родиться"
+        },
+        {
+          "reading": "わたしたち",
+          "kanjiForm": "",
+          "meaningRu": "мы"
+        },
+        {
+          "reading": "コート",
+          "kanjiForm": "",
+          "meaningRu": "пальто"
+        },
+        {
+          "reading": "セーター",
+          "kanjiForm": "",
+          "meaningRu": "свитер"
+        },
+        {
+          "reading": "スーツ*",
+          "kanjiForm": "",
+          "meaningRu": "костюм"
+        },
+        {
+          "reading": "ぼうし",
+          "kanjiForm": "帽子",
+          "meaningRu": "головной убор (шапка, шляпа и т.д.)"
+        },
+        {
+          "reading": "めがね",
+          "kanjiForm": "眼鏡",
+          "meaningRu": "очки"
+        },
+        {
+          "reading": "ケーキ",
+          "kanjiForm": "",
+          "meaningRu": "торт, пирожное"
+        },
+        {
+          "reading": "[お]べんとう",
+          "kanjiForm": "[お]弁当",
+          "meaningRu": "(о-) бэнто, коробка с готовым обедом"
+        },
+        {
+          "reading": "ロボット",
+          "kanjiForm": "",
+          "meaningRu": "робот"
+        },
+        {
+          "reading": "ユーモア",
+          "kanjiForm": "",
+          "meaningRu": "юмор"
+        },
+        {
+          "reading": "つごう",
+          "kanjiForm": "都合",
+          "meaningRu": "обстоятельства, ситуация, обстановка"
+        },
+        {
+          "reading": "よく",
+          "kanjiForm": "",
+          "meaningRu": "часто"
+        },
+        {
+          "reading": "パリ",
+          "kanjiForm": "",
+          "meaningRu": "Париж"
+        },
+        {
+          "reading": "ばんりのちょうじょう",
+          "kanjiForm": "万里の長城",
+          "meaningRu": "Великая китайская стена"
+        },
+        {
+          "reading": "みんなのアンケート",
+          "kanjiForm": "",
+          "meaningRu": "вымышленное название социологического опроса"
+        }
+      ]
+    },
+    {
+      "lesson": 23,
+      "words": [
+        {
+          "reading": "ききます [せんせいに～]",
+          "kanjiForm": "聞きます [先生に～]",
+          "meaningRu": "спрашивать, задавать вопрос [у преподавателя]"
+        },
+        {
+          "reading": "まわします",
+          "kanjiForm": "回します",
+          "meaningRu": "поворачивать, вертеть (руль, ручку и т.п.)"
+        },
+        {
+          "reading": "ひきます",
+          "kanjiForm": "引きます",
+          "meaningRu": "тянуть"
+        },
+        {
+          "reading": "かえます",
+          "kanjiForm": "変えます",
+          "meaningRu": "менять, изменять"
+        },
+        {
+          "reading": "さわります [ドアに～]",
+          "kanjiForm": "触ります [ドアに～]",
+          "meaningRu": "трогать, прикасаться [к двери]"
+        },
+        {
+          "reading": "でます [おつりが～]",
+          "kanjiForm": "出ます [お釣りが～]",
+          "meaningRu": "выходить, появляться (появится [сдача])"
+        },
+        {
+          "reading": "あるきます",
+          "kanjiForm": "歩きます",
+          "meaningRu": "идти, ходить пешком"
+        },
+        {
+          "reading": "わたります [はしを～]",
+          "kanjiForm": "渡ります [橋を～]",
+          "meaningRu": "переходить [по мосту]"
+        },
+        {
+          "reading": "まがります [みぎへ～]",
+          "kanjiForm": "曲がります [右へ～]",
+          "meaningRu": "сгибаться, огибать, поворачивать [направо]"
+        },
+        {
+          "reading": "さびしい",
+          "kanjiForm": "寂しい",
+          "meaningRu": "грустный"
+        },
+        {
+          "reading": "[お]ゆ",
+          "kanjiForm": "[お]湯",
+          "meaningRu": "горячая вода, кипяток"
+        },
+        {
+          "reading": "おと",
+          "kanjiForm": "音",
+          "meaningRu": "звук"
+        },
+        {
+          "reading": "サイズ",
+          "kanjiForm": "",
+          "meaningRu": "размер"
+        },
+        {
+          "reading": "こしょう",
+          "kanjiForm": "故障",
+          "meaningRu": "неисправность, авария (～します ломаться)"
+        },
+        {
+          "reading": "みち",
+          "kanjiForm": "道",
+          "meaningRu": "дорога, улица"
+        },
+        {
+          "reading": "こうさてん",
+          "kanjiForm": "交差点",
+          "meaningRu": "перекрёсток"
+        },
+        {
+          "reading": "しんごう",
+          "kanjiForm": "信号",
+          "meaningRu": "светофор"
+        },
+        {
+          "reading": "かど",
+          "kanjiForm": "角",
+          "meaningRu": "угол (внешний, угол дома и т.п.)"
+        },
+        {
+          "reading": "はし",
+          "kanjiForm": "橋",
+          "meaningRu": "мост"
+        },
+        {
+          "reading": "ちゅうしゃじょう",
+          "kanjiForm": "駐車場",
+          "meaningRu": "автостоянка, парковка"
+        },
+        {
+          "reading": "たてもの",
+          "kanjiForm": "建物",
+          "meaningRu": "здание"
+        },
+        {
+          "reading": "なんかいも",
+          "kanjiForm": "何回も",
+          "meaningRu": "много раз, не раз"
+        },
+        {
+          "reading": "－め",
+          "kanjiForm": "－目",
+          "meaningRu": "(какой)-й по счету – суффикс порядковых числительных"
+        },
+        {
+          "reading": "しょうとくたいし",
+          "kanjiForm": "聖徳太子",
+          "meaningRu": "Принц Сётоку (574 – 622)"
+        },
+        {
+          "reading": "ほうりゅうじ",
+          "kanjiForm": "法隆寺",
+          "meaningRu": "Хорюдзи – храм в префектуре Нара, построенный принцем Сётоку в начале VII века."
+        },
+        {
+          "reading": "げんきちゃ",
+          "kanjiForm": "元気茶",
+          "meaningRu": "вымышленное название чая"
+        },
+        {
+          "reading": "ほんだえき",
+          "kanjiForm": "本田駅",
+          "meaningRu": "вымышленное название станции"
+        },
+        {
+          "reading": "としょかんまえ",
+          "kanjiForm": "図書館前",
+          "meaningRu": "вымышленное название автобусной остановки"
+        }
+      ]
+    },
+    {
+      "lesson": 24,
+      "words": [
+        {
+          "reading": "くれます",
+          "kanjiForm": "",
+          "meaningRu": "давать (мне)"
+        },
+        {
+          "reading": "なおします",
+          "kanjiForm": "直します",
+          "meaningRu": "исправлять, чинить"
+        },
+        {
+          "reading": "つれて いきます",
+          "kanjiForm": "連れて 行きます",
+          "meaningRu": "брать с собой, идти в сопровождении"
+        },
+        {
+          "reading": "つれて きます*",
+          "kanjiForm": "連れて 来ます",
+          "meaningRu": "приводить с собой, приходить с кем-то"
+        },
+        {
+          "reading": "おくります [ひとを～]",
+          "kanjiForm": "送ります [人を～]",
+          "meaningRu": "провожать (до станции, до дома и т.п.) [человека]"
+        },
+        {
+          "reading": "しょうかいします",
+          "kanjiForm": "紹介します",
+          "meaningRu": "представлять, знакомить"
+        },
+        {
+          "reading": "あんないします",
+          "kanjiForm": "案内します",
+          "meaningRu": "показывать, знакомить (с чем-либо)"
+        },
+        {
+          "reading": "せつめいします",
+          "kanjiForm": "説明します",
+          "meaningRu": "объяснять"
+        },
+        {
+          "reading": "おじいさん／おじいちゃん",
+          "kanjiForm": "",
+          "meaningRu": "дедушка, пожилой мужчина"
+        },
+        {
+          "reading": "おばあさん／おばあちゃん",
+          "kanjiForm": "",
+          "meaningRu": "бабушка, пожилая женщина"
+        },
+        {
+          "reading": "じゅんび",
+          "kanjiForm": "準備",
+          "meaningRu": "подготовка (~[を] します готовить [-ся])"
+        },
+        {
+          "reading": "ひっこし",
+          "kanjiForm": "引っ越し",
+          "meaningRu": "переезд (~[を] します переезжать на новую квартиру и т.п.)"
+        },
+        {
+          "reading": "[お]かし",
+          "kanjiForm": "[お]菓子",
+          "meaningRu": "сладости, конфеты"
+        },
+        {
+          "reading": "ホームステイ",
+          "kanjiForm": "",
+          "meaningRu": "жить на пансионе в семье"
+        },
+        {
+          "reading": "ぜんぶ",
+          "kanjiForm": "全部",
+          "meaningRu": "всё (обобщающее местоимение; не употребляется по отношению к людям)"
+        },
+        {
+          "reading": "じぶんで",
+          "kanjiForm": "自分で",
+          "meaningRu": "(делать) самому"
+        },
+        {
+          "reading": "ははのひ",
+          "kanjiForm": "母の日",
+          "meaningRu": "день Матери"
+        }
+      ]
+    },
+    {
+      "lesson": 25,
+      "words": [
+        {
+          "reading": "かんがえます",
+          "kanjiForm": "考えます",
+          "meaningRu": "думать, полагать, считать"
+        },
+        {
+          "reading": "つきます",
+          "kanjiForm": "着きます",
+          "meaningRu": "прибывать, приходить"
+        },
+        {
+          "reading": "とります [としを～]",
+          "kanjiForm": "取ります [年を～]",
+          "meaningRu": "становиться старше"
+        },
+        {
+          "reading": "たります",
+          "kanjiForm": "足ります",
+          "meaningRu": "хватать, быть достаточным"
+        },
+        {
+          "reading": "いなか",
+          "kanjiForm": "田舎",
+          "meaningRu": "сельская местность, (родная) деревня"
+        },
+        {
+          "reading": "チャンス",
+          "kanjiForm": "",
+          "meaningRu": "шанс"
+        },
+        {
+          "reading": "おく",
+          "kanjiForm": "億",
+          "meaningRu": "сто миллионов"
+        },
+        {
+          "reading": "もし [～たら]",
+          "kanjiForm": "",
+          "meaningRu": "если ～"
+        },
+        {
+          "reading": "いみ",
+          "kanjiForm": "意味",
+          "meaningRu": "значение, смысл"
+        },
+        {
+          "reading": "ベトナム",
+          "kanjiForm": "",
+          "meaningRu": "Вьетнам"
+        }
+      ]
+    }
+  ]
+}

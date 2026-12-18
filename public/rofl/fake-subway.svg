@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Fake endless runner placeholder">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ec8ff"/>
+      <stop offset="55%" stop-color="#c8e9ff"/>
+      <stop offset="100%" stop-color="#e8f4ff"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b7280"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="640" rx="28" fill="url(#sky)"/>
+  <!-- buildings silhouette -->
+  <g fill="#94a3b8" opacity="0.55">
+    <rect x="0" y="210" width="70" height="180"/>
+    <rect x="55" y="160" width="55" height="230"/>
+    <rect x="250" y="180" width="60" height="210"/>
+    <rect x="300" y="140" width="60" height="250"/>
+  </g>
+  <!-- tracks converging -->
+  <path d="M40 640 L150 280 L210 280 L320 640 Z" fill="url(#rail)"/>
+  <path d="M150 280 L210 280" stroke="#9ca3af" stroke-width="4"/>
+  <g stroke="#d1d5db" stroke-width="3" stroke-dasharray="18 16">
+    <path d="M160 300 L120 640"/>
+    <path d="M180 300 L180 640"/>
+    <path d="M200 300 L240 640"/>
+  </g>
+  <!-- train cars far -->
+  <g>
+    <rect x="118" y="250" width="54" height="36" rx="6" fill="#fbbf24"/>
+    <rect x="124" y="256" width="16" height="12" rx="2" fill="#1e293b"/>
+    <rect x="148" y="256" width="16" height="12" rx="2" fill="#1e293b"/>
+  </g>
+  <!-- coin -->
+  <circle cx="210" cy="360" r="16" fill="#facc15" stroke="#ca8a04" stroke-width="3"/>
+  <text x="210" y="366" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#854d0e">$</text>
+  <!-- runner blob -->
+  <g transform="translate(148,430)">
+    <ellipse cx="32" cy="78" rx="28" ry="10" fill="#000" opacity="0.18"/>
+    <rect x="18" y="34" width="28" height="36" rx="10" fill="url(#hood)"/>
+    <circle cx="32" cy="22" r="14" fill="#fde68a"/>
+    <path d="M18 16 Q32 0 46 16" fill="#ea580c"/>
+    <rect x="8" y="68" width="12" height="22" rx="5" fill="#1e293b"/>
+    <rect x="44" y="68" width="12" height="22" rx="5" fill="#1e293b"/>
+  </g>
+  <!-- HUD -->
+  <rect x="18" y="18" width="120" height="36" rx="12" fill="#000" opacity="0.28"/>
+  <text x="78" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">SCORE 404</text>
+  <text x="180" y="610" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155" opacity="0.75">Subway? Surfers? · static fake</text>
+</svg>

@@ -1,0 +1,1319 @@
+{
+  "lessons": [
+    {
+      "lesson": 1,
+      "words": [
+        {
+          "reading": "わたし",
+          "kanjiForm": "",
+          "meaningRu": "я"
+        },
+        {
+          "reading": "あなた",
+          "kanjiForm": "",
+          "meaningRu": "вы (ты)"
+        },
+        {
+          "reading": "あの ひと",
+          "kanjiForm": "あの 人",
+          "meaningRu": "он, она"
+        },
+        {
+          "reading": "(あの かた)",
+          "kanjiForm": "(あの 方)",
+          "meaningRu": "(あの かた — вежливый эквивалент あの ひと)"
+        },
+        {
+          "reading": "～さん",
+          "kanjiForm": "",
+          "meaningRu": "господин, госпожа (нейтрально-вежливый суффикс, ставится после имени или фамилии)"
+        },
+        {
+          "reading": "～ちゃん",
+          "kanjiForm": "",
+          "meaningRu": "(уменьшительно-ласкательный суффикс, обычно употребляется с именами детей)"
+        },
+        {
+          "reading": "～じん",
+          "kanjiForm": "～人",
+          "meaningRu": "человек (выступает в роли послелога, обозначающего национальность или принадлежность к какой-либо стране, напр. アメリカじん — американец)"
+        },
+        {
+          "reading": "せんせい",
+          "kanjiForm": "先生",
+          "meaningRu": "учитель, преподаватель (не употребляется в речи о себе)"
+        },
+        {
+          "reading": "きょうし",
+          "kanjiForm": "教師",
+          "meaningRu": "учитель, преподаватель (употребляется в речи о себе)"
+        },
+        {
+          "reading": "がくせい",
+          "kanjiForm": "学生",
+          "meaningRu": "студент"
+        },
+        {
+          "reading": "かいしゃいん",
+          "kanjiForm": "会社員",
+          "meaningRu": "служащий фирмы"
+        },
+        {
+          "reading": "しゃいん",
+          "kanjiForm": "社員",
+          "meaningRu": "служащий фирмы ～ (выступает в роли послелога, обозначающего работающего по найму в штате фирмы, напр.: IMC の しゃいん)"
+        },
+        {
+          "reading": "ぎんこういん",
+          "kanjiForm": "銀行員",
+          "meaningRu": "служащий банка"
+        },
+        {
+          "reading": "いしゃ",
+          "kanjiForm": "医者",
+          "meaningRu": "врач"
+        },
+        {
+          "reading": "けんきゅうしゃ",
+          "kanjiForm": "研究者",
+          "meaningRu": "исследователь, учёный"
+        },
+        {
+          "reading": "だいがく",
+          "kanjiForm": "大学",
+          "meaningRu": "университет"
+        },
+        {
+          "reading": "びょういん",
+          "kanjiForm": "病院",
+          "meaningRu": "больница"
+        },
+        {
+          "reading": "だれ (どなた)",
+          "kanjiForm": "",
+          "meaningRu": "кто (どなた — вежливый эквивалент だれ)"
+        },
+        {
+          "reading": "－さい",
+          "kanjiForm": "－歳",
+          "meaningRu": "— лет (о возрасте)"
+        },
+        {
+          "reading": "なんさい (おいくつ)",
+          "kanjiForm": "何歳",
+          "meaningRu": "Сколько лет? (おいくつ — вежливый эквивалент なんさい)"
+        },
+        {
+          "reading": "はい",
+          "kanjiForm": "",
+          "meaningRu": "Да."
+        },
+        {
+          "reading": "いいえ",
+          "kanjiForm": "",
+          "meaningRu": "Нет."
+        },
+        {
+          "reading": "はじめまして。",
+          "kanjiForm": "初めまして。",
+          "meaningRu": "Эта фраза обычно произносится при знакомстве, перед тем как представиться, дословно «Мы встречаемся впервые»."
+        },
+        {
+          "reading": "～から きました。",
+          "kanjiForm": "～から 来ました。",
+          "meaningRu": "Я (он, она и т.д.) приехал (-а, -и) из ～"
+        },
+        {
+          "reading": "[どうぞ] よろしく [おねがいします]。",
+          "kanjiForm": "[どうぞ] よろしく [お願いします]。",
+          "meaningRu": "Прошу Вашего расположения. (дословно «Прошу вашей милости») — этой фразой обычно заканчивается представление (самопредставление) при знакомстве."
+        },
+        {
+          "reading": "しつれいですが",
+          "kanjiForm": "失礼ですが",
+          "meaningRu": "Извините, но... (этой фразой обычно начинается вопрос о личной информации или персональных данных собеседника, напр.: имя, фамилия, адрес и т.п.)"
+        },
+        {
+          "reading": "おなまえは？",
+          "kanjiForm": "お名前は？",
+          "meaningRu": "Как вас зовут?"
+        },
+        {
+          "reading": "こちらは ～さんです。",
+          "kanjiForm": "",
+          "meaningRu": "Это г-н / г-жа ～."
+        },
+        {
+          "reading": "アメリカ",
+          "kanjiForm": "",
+          "meaningRu": "Америка, США"
+        },
+        {
+          "reading": "イギリス",
+          "kanjiForm": "",
+          "meaningRu": "Англия, Великобритания"
+        },
+        {
+          "reading": "インド",
+          "kanjiForm": "",
+          "meaningRu": "Индия"
+        },
+        {
+          "reading": "インドネシア",
+          "kanjiForm": "",
+          "meaningRu": "Индонезия"
+        },
+        {
+          "reading": "かんこく",
+          "kanjiForm": "韓国",
+          "meaningRu": "Южная Корея"
+        },
+        {
+          "reading": "タイ",
+          "kanjiForm": "",
+          "meaningRu": "Таиланд"
+        },
+        {
+          "reading": "ちゅうごく",
+          "kanjiForm": "中国",
+          "meaningRu": "Китай"
+        },
+        {
+          "reading": "ドイツ",
+          "kanjiForm": "",
+          "meaningRu": "Германия"
+        },
+        {
+          "reading": "にほん",
+          "kanjiForm": "日本",
+          "meaningRu": "Япония"
+        },
+        {
+          "reading": "ブラジル",
+          "kanjiForm": "",
+          "meaningRu": "Бразилия"
+        },
+        {
+          "reading": "IMC ／ パワーでんき ／ ブラジルエアー",
+          "kanjiForm": "IMC ／ パワー電気 ／ ブラジルエアー",
+          "meaningRu": "вымышленные названия компаний"
+        },
+        {
+          "reading": "AKC",
+          "kanjiForm": "",
+          "meaningRu": "вымышленное название НИИ"
+        },
+        {
+          "reading": "こうべびょういん",
+          "kanjiForm": "神戸病院",
+          "meaningRu": "вымышленное название больницы"
+        },
+        {
+          "reading": "さくらだいがく ／ ふじだいがく",
+          "kanjiForm": "さくら大学 ／ 富士大学",
+          "meaningRu": "вымышленные названия университетов"
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "words": [
+        {
+          "reading": "これ",
+          "kanjiForm": "",
+          "meaningRu": "это (о предмете, более близком к говорящему)"
+        },
+        {
+          "reading": "それ",
+          "kanjiForm": "",
+          "meaningRu": "это, то (о предмете, более близком к собеседнику)"
+        },
+        {
+          "reading": "あれ",
+          "kanjiForm": "",
+          "meaningRu": "то (о предмете, одинаково удалённом как от говорящего, так и от собеседника)"
+        },
+        {
+          "reading": "この ～",
+          "kanjiForm": "",
+          "meaningRu": "этот"
+        },
+        {
+          "reading": "その ～*",
+          "kanjiForm": "",
+          "meaningRu": "этот, тот"
+        },
+        {
+          "reading": "あの ～*",
+          "kanjiForm": "",
+          "meaningRu": "тот"
+        },
+        {
+          "reading": "ほん",
+          "kanjiForm": "本",
+          "meaningRu": "книга"
+        },
+        {
+          "reading": "じしょ",
+          "kanjiForm": "辞書",
+          "meaningRu": "словарь"
+        },
+        {
+          "reading": "ざっし",
+          "kanjiForm": "雑誌",
+          "meaningRu": "журнал"
+        },
+        {
+          "reading": "しんぶん",
+          "kanjiForm": "新聞",
+          "meaningRu": "газета"
+        },
+        {
+          "reading": "ノート",
+          "kanjiForm": "",
+          "meaningRu": "тетрадь"
+        },
+        {
+          "reading": "てちょう",
+          "kanjiForm": "手帳",
+          "meaningRu": "записная книжка, блокнот"
+        },
+        {
+          "reading": "めいし",
+          "kanjiForm": "名刺",
+          "meaningRu": "визитная карточка"
+        },
+        {
+          "reading": "カード",
+          "kanjiForm": "",
+          "meaningRu": "(кредитная) карта, карточка, открытка"
+        },
+        {
+          "reading": "えんぴつ",
+          "kanjiForm": "鉛筆",
+          "meaningRu": "карандаш"
+        },
+        {
+          "reading": "ボールペン",
+          "kanjiForm": "",
+          "meaningRu": "шариковая ручка"
+        },
+        {
+          "reading": "シャープペンシル",
+          "kanjiForm": "",
+          "meaningRu": "автоматический карандаш"
+        },
+        {
+          "reading": "かぎ",
+          "kanjiForm": "",
+          "meaningRu": "ключ"
+        },
+        {
+          "reading": "とけい",
+          "kanjiForm": "時計",
+          "meaningRu": "часы"
+        },
+        {
+          "reading": "かさ",
+          "kanjiForm": "傘",
+          "meaningRu": "зонт"
+        },
+        {
+          "reading": "かばん",
+          "kanjiForm": "",
+          "meaningRu": "портфель, кейс"
+        },
+        {
+          "reading": "CD",
+          "kanjiForm": "",
+          "meaningRu": "CD (компакт-диск)"
+        },
+        {
+          "reading": "テレビ",
+          "kanjiForm": "",
+          "meaningRu": "телевизор"
+        },
+        {
+          "reading": "ラジオ",
+          "kanjiForm": "",
+          "meaningRu": "радио"
+        },
+        {
+          "reading": "カメラ",
+          "kanjiForm": "",
+          "meaningRu": "фотоаппарат"
+        },
+        {
+          "reading": "コンピューター",
+          "kanjiForm": "",
+          "meaningRu": "компьютер"
+        },
+        {
+          "reading": "くるま",
+          "kanjiForm": "車",
+          "meaningRu": "автомобиль"
+        },
+        {
+          "reading": "つくえ",
+          "kanjiForm": "机",
+          "meaningRu": "стол, письменный стол"
+        },
+        {
+          "reading": "いす",
+          "kanjiForm": "",
+          "meaningRu": "стул"
+        },
+        {
+          "reading": "チョコレート",
+          "kanjiForm": "",
+          "meaningRu": "шоколад"
+        },
+        {
+          "reading": "コーヒー",
+          "kanjiForm": "",
+          "meaningRu": "кофе"
+        },
+        {
+          "reading": "[お]みやげ",
+          "kanjiForm": "[お]土産",
+          "meaningRu": "сувенир, подарок"
+        },
+        {
+          "reading": "えいご",
+          "kanjiForm": "英語",
+          "meaningRu": "английский язык"
+        },
+        {
+          "reading": "にほんご",
+          "kanjiForm": "日本語",
+          "meaningRu": "японский язык"
+        },
+        {
+          "reading": "～ご",
+          "kanjiForm": "～語",
+          "meaningRu": "～ язык"
+        },
+        {
+          "reading": "なん",
+          "kanjiForm": "何",
+          "meaningRu": "что? (вопросительное местоимение)"
+        },
+        {
+          "reading": "そう",
+          "kanjiForm": "",
+          "meaningRu": "так"
+        },
+        {
+          "reading": "あのう",
+          "kanjiForm": "",
+          "meaningRu": "М-м... / ну / как вам сказать... (выражает замешательство, напр.: в начале разговора)"
+        },
+        {
+          "reading": "えっ",
+          "kanjiForm": "",
+          "meaningRu": "Что? / Вот как? / Правда? / Неужели? (выражает удивление по поводу услышанного)"
+        },
+        {
+          "reading": "どうぞ。",
+          "kanjiForm": "",
+          "meaningRu": "Пожалуйста. (используется при предложении чего-либо кому-либо)"
+        },
+        {
+          "reading": "[どうも] ありがとう [ございます]。",
+          "kanjiForm": "",
+          "meaningRu": "Большое спасибо!"
+        },
+        {
+          "reading": "そうですか。",
+          "kanjiForm": "",
+          "meaningRu": "Вот оно что. / Вот в чем дело, понятно."
+        },
+        {
+          "reading": "ちがいます。",
+          "kanjiForm": "違います。",
+          "meaningRu": "Нет, это не так. / Нет, это не ... / Нет, это неправильно."
+        },
+        {
+          "reading": "あ",
+          "kanjiForm": "",
+          "meaningRu": "Ах! (легкое удивление по поводу собственной забывчивости, оплошности и т.п.)"
+        },
+        {
+          "reading": "これから おせわに なります。",
+          "kanjiForm": "これから お世話に なります。",
+          "meaningRu": "С надеждой на вашу поддержку. (произносится при знакомстве вновь прибывшим, а также младшим или нижестоящим собеседником)"
+        },
+        {
+          "reading": "こちらこそ [どうぞ] よろしく [おねがいします]。",
+          "kanjiForm": "こちらこそ [どうぞ] よろしく [お願いします]。",
+          "meaningRu": "Мне тоже очень приятно. (в ответ на [どうぞ] よろしく [お願いします])"
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "words": [
+        {
+          "reading": "ここ",
+          "kanjiForm": "",
+          "meaningRu": "здесь (о месте, более близком к говорящему)"
+        },
+        {
+          "reading": "そこ",
+          "kanjiForm": "",
+          "meaningRu": "здесь, там (о месте, более близком к собеседнику)"
+        },
+        {
+          "reading": "あそこ",
+          "kanjiForm": "",
+          "meaningRu": "там (о месте, одинаково удалённом как от говорящего, так и от собеседника)"
+        },
+        {
+          "reading": "どこ",
+          "kanjiForm": "",
+          "meaningRu": "где"
+        },
+        {
+          "reading": "こちら",
+          "kanjiForm": "",
+          "meaningRu": "здесь; сюда (вежливый эквивалент ここ)"
+        },
+        {
+          "reading": "そちら",
+          "kanjiForm": "",
+          "meaningRu": "здесь, там; туда (вежливый эквивалент そこ)"
+        },
+        {
+          "reading": "あちら",
+          "kanjiForm": "",
+          "meaningRu": "там; туда (вежливый эквивалент あそこ)"
+        },
+        {
+          "reading": "どちら",
+          "kanjiForm": "",
+          "meaningRu": "где; куда (вежливый эквивалент どこ)"
+        },
+        {
+          "reading": "きょうしつ",
+          "kanjiForm": "教室",
+          "meaningRu": "аудитория, класс"
+        },
+        {
+          "reading": "しょくどう",
+          "kanjiForm": "食堂",
+          "meaningRu": "столовая"
+        },
+        {
+          "reading": "じむしょ",
+          "kanjiForm": "事務所",
+          "meaningRu": "контора, офис"
+        },
+        {
+          "reading": "かいぎしつ",
+          "kanjiForm": "会議室",
+          "meaningRu": "зал заседаний"
+        },
+        {
+          "reading": "うけつけ",
+          "kanjiForm": "受付",
+          "meaningRu": "приёмная, регистратура, стойка администратора (ресепшен, например: в гостинице или в спортклубе)"
+        },
+        {
+          "reading": "ロビー",
+          "kanjiForm": "",
+          "meaningRu": "вестибюль, холл"
+        },
+        {
+          "reading": "へや",
+          "kanjiForm": "部屋",
+          "meaningRu": "комната"
+        },
+        {
+          "reading": "トイレ (おてあらい)",
+          "kanjiForm": "(お手洗い)",
+          "meaningRu": "туалет"
+        },
+        {
+          "reading": "かいだん",
+          "kanjiForm": "階段",
+          "meaningRu": "лестница"
+        },
+        {
+          "reading": "エレベーター",
+          "kanjiForm": "",
+          "meaningRu": "лифт"
+        },
+        {
+          "reading": "エスカレーター",
+          "kanjiForm": "",
+          "meaningRu": "эскалатор"
+        },
+        {
+          "reading": "じどうはんばいき",
+          "kanjiForm": "自動販売機",
+          "meaningRu": "автомат по продаже (напитков, марок и т.п.)"
+        },
+        {
+          "reading": "でんわ",
+          "kanjiForm": "電話",
+          "meaningRu": "телефон, телефонный разговор"
+        },
+        {
+          "reading": "[お]くに",
+          "kanjiForm": "[お]国",
+          "meaningRu": "страна"
+        },
+        {
+          "reading": "かいしゃ",
+          "kanjiForm": "会社",
+          "meaningRu": "компания, фирма"
+        },
+        {
+          "reading": "うち",
+          "kanjiForm": "",
+          "meaningRu": "дом"
+        },
+        {
+          "reading": "くつ",
+          "kanjiForm": "靴",
+          "meaningRu": "обувь, туфли"
+        },
+        {
+          "reading": "ネクタイ",
+          "kanjiForm": "",
+          "meaningRu": "галстук"
+        },
+        {
+          "reading": "ワイン",
+          "kanjiForm": "",
+          "meaningRu": "вино"
+        },
+        {
+          "reading": "うりば",
+          "kanjiForm": "売り場",
+          "meaningRu": "прилавок, отдел (в магазине)"
+        },
+        {
+          "reading": "ちか",
+          "kanjiForm": "地下",
+          "meaningRu": "подвальное помещение, подвальный этаж"
+        },
+        {
+          "reading": "ーかい（がい）",
+          "kanjiForm": "ー階",
+          "meaningRu": "ーй этаж"
+        },
+        {
+          "reading": "なんがい*",
+          "kanjiForm": "何階",
+          "meaningRu": "какой этаж?"
+        },
+        {
+          "reading": "ーえん",
+          "kanjiForm": "ー円",
+          "meaningRu": "ー иен"
+        },
+        {
+          "reading": "いくら",
+          "kanjiForm": "",
+          "meaningRu": "сколько стоит"
+        },
+        {
+          "reading": "ひゃく",
+          "kanjiForm": "百",
+          "meaningRu": "сто"
+        },
+        {
+          "reading": "せん",
+          "kanjiForm": "千",
+          "meaningRu": "тысяча"
+        },
+        {
+          "reading": "まん",
+          "kanjiForm": "万",
+          "meaningRu": "десять тысяч"
+        },
+        {
+          "reading": "すみません。",
+          "kanjiForm": "",
+          "meaningRu": "Извините."
+        },
+        {
+          "reading": "どうも。",
+          "kanjiForm": "",
+          "meaningRu": "Спасибо."
+        },
+        {
+          "reading": "いらっしゃいませ。",
+          "kanjiForm": "",
+          "meaningRu": "Добро пожаловать! (приветствие в адрес гостя в гостинице, покупателя в магазине и т.п.)"
+        },
+        {
+          "reading": "[～を] みせて ください。",
+          "kanjiForm": "[～を] 見せて ください。",
+          "meaningRu": "Пожалуйста, покажите [～]."
+        },
+        {
+          "reading": "じゃ",
+          "kanjiForm": "",
+          "meaningRu": "Что ж... (перед принятием решения)"
+        },
+        {
+          "reading": "[～を] ください。",
+          "kanjiForm": "",
+          "meaningRu": "Пожалуйста, дайте [～]."
+        },
+        {
+          "reading": "イタリア",
+          "kanjiForm": "",
+          "meaningRu": "Италия"
+        },
+        {
+          "reading": "スイス",
+          "kanjiForm": "",
+          "meaningRu": "Швейцария"
+        },
+        {
+          "reading": "フランス",
+          "kanjiForm": "",
+          "meaningRu": "Франция"
+        },
+        {
+          "reading": "ジャカルタ",
+          "kanjiForm": "",
+          "meaningRu": "Джакарта"
+        },
+        {
+          "reading": "バンコク",
+          "kanjiForm": "",
+          "meaningRu": "Банкок"
+        },
+        {
+          "reading": "ベルリン",
+          "kanjiForm": "",
+          "meaningRu": "Берлин"
+        },
+        {
+          "reading": "しんおおさか",
+          "kanjiForm": "新大阪",
+          "meaningRu": "название станции в г. Осака"
+        }
+      ]
+    },
+    {
+      "lesson": 4,
+      "words": [
+        {
+          "reading": "おきます",
+          "kanjiForm": "起きます",
+          "meaningRu": "вставать, просыпаться"
+        },
+        {
+          "reading": "ねます",
+          "kanjiForm": "寝ます",
+          "meaningRu": "ложиться спать, спать, пребывать в покое"
+        },
+        {
+          "reading": "はたらきます",
+          "kanjiForm": "働きます",
+          "meaningRu": "работать"
+        },
+        {
+          "reading": "やすみます",
+          "kanjiForm": "休みます",
+          "meaningRu": "отдыхать, брать отпуск"
+        },
+        {
+          "reading": "べんきょうします",
+          "kanjiForm": "勉強します",
+          "meaningRu": "заниматься, учиться"
+        },
+        {
+          "reading": "おわります",
+          "kanjiForm": "終わります",
+          "meaningRu": "заканчивать, заканчиваться"
+        },
+        {
+          "reading": "デパート",
+          "kanjiForm": "",
+          "meaningRu": "универмаг"
+        },
+        {
+          "reading": "ぎんこう",
+          "kanjiForm": "銀行",
+          "meaningRu": "банк"
+        },
+        {
+          "reading": "ゆうびんきょく",
+          "kanjiForm": "郵便局",
+          "meaningRu": "почта, почтовое отделение"
+        },
+        {
+          "reading": "としょかん",
+          "kanjiForm": "図書館",
+          "meaningRu": "библиотека"
+        },
+        {
+          "reading": "びじゅつかん",
+          "kanjiForm": "美術館",
+          "meaningRu": "художественный музей"
+        },
+        {
+          "reading": "いま",
+          "kanjiForm": "今",
+          "meaningRu": "сейчас"
+        },
+        {
+          "reading": "ーじ",
+          "kanjiForm": "ー時",
+          "meaningRu": "ー часов"
+        },
+        {
+          "reading": "ーふん（ーぷん）",
+          "kanjiForm": "ー分",
+          "meaningRu": "ー минут"
+        },
+        {
+          "reading": "はん",
+          "kanjiForm": "半",
+          "meaningRu": "половина (например: половина седьмого)"
+        },
+        {
+          "reading": "なんじ",
+          "kanjiForm": "何時",
+          "meaningRu": "сколько времени"
+        },
+        {
+          "reading": "なんぷん*",
+          "kanjiForm": "何分",
+          "meaningRu": "сколько минут"
+        },
+        {
+          "reading": "ごぜん",
+          "kanjiForm": "午前",
+          "meaningRu": "первая половина дня"
+        },
+        {
+          "reading": "ごご",
+          "kanjiForm": "午後",
+          "meaningRu": "вторая половина дня"
+        },
+        {
+          "reading": "あさ",
+          "kanjiForm": "朝",
+          "meaningRu": "утро"
+        },
+        {
+          "reading": "ひる",
+          "kanjiForm": "昼",
+          "meaningRu": "день"
+        },
+        {
+          "reading": "ばん（よる）",
+          "kanjiForm": "晩（夜）",
+          "meaningRu": "вечер (поздний вечер)"
+        },
+        {
+          "reading": "おととい",
+          "kanjiForm": "",
+          "meaningRu": "позавчера"
+        },
+        {
+          "reading": "きのう",
+          "kanjiForm": "",
+          "meaningRu": "вчера"
+        },
+        {
+          "reading": "きょう",
+          "kanjiForm": "",
+          "meaningRu": "сегодня"
+        },
+        {
+          "reading": "あした",
+          "kanjiForm": "",
+          "meaningRu": "завтра"
+        },
+        {
+          "reading": "あさって",
+          "kanjiForm": "",
+          "meaningRu": "послезавтра"
+        },
+        {
+          "reading": "けさ",
+          "kanjiForm": "",
+          "meaningRu": "сегодня утром"
+        },
+        {
+          "reading": "こんばん",
+          "kanjiForm": "今晩",
+          "meaningRu": "сегодня вечером"
+        },
+        {
+          "reading": "やすみ",
+          "kanjiForm": "休み",
+          "meaningRu": "выходной день, праздничный день; отдых, перерыв"
+        },
+        {
+          "reading": "ひるやすみ",
+          "kanjiForm": "昼休み",
+          "meaningRu": "обеденный перерыв"
+        },
+        {
+          "reading": "しけん",
+          "kanjiForm": "試験",
+          "meaningRu": "экзамен"
+        },
+        {
+          "reading": "かいぎ",
+          "kanjiForm": "会議",
+          "meaningRu": "собрание, заседание, совещание (～を します: проводить собрание, устраивать совещание)"
+        },
+        {
+          "reading": "えいが",
+          "kanjiForm": "映画",
+          "meaningRu": "кинофильм"
+        },
+        {
+          "reading": "まいあさ",
+          "kanjiForm": "毎朝",
+          "meaningRu": "каждое утро"
+        },
+        {
+          "reading": "まいばん",
+          "kanjiForm": "毎晩",
+          "meaningRu": "каждый вечер"
+        },
+        {
+          "reading": "まいにち",
+          "kanjiForm": "毎日",
+          "meaningRu": "каждый день"
+        },
+        {
+          "reading": "げつようび",
+          "kanjiForm": "月曜日",
+          "meaningRu": "понедельник"
+        },
+        {
+          "reading": "かようび",
+          "kanjiForm": "火曜日",
+          "meaningRu": "вторник"
+        },
+        {
+          "reading": "すいようび",
+          "kanjiForm": "水曜日",
+          "meaningRu": "среда"
+        },
+        {
+          "reading": "もくようび",
+          "kanjiForm": "木曜日",
+          "meaningRu": "четверг"
+        },
+        {
+          "reading": "きんようび",
+          "kanjiForm": "金曜日",
+          "meaningRu": "пятница"
+        },
+        {
+          "reading": "どようび",
+          "kanjiForm": "土曜日",
+          "meaningRu": "суббота"
+        },
+        {
+          "reading": "にちようび",
+          "kanjiForm": "日曜日",
+          "meaningRu": "воскресенье"
+        },
+        {
+          "reading": "なんようび",
+          "kanjiForm": "何曜日",
+          "meaningRu": "какой день недели"
+        },
+        {
+          "reading": "～から",
+          "kanjiForm": "",
+          "meaningRu": "с ～"
+        },
+        {
+          "reading": "～まで",
+          "kanjiForm": "",
+          "meaningRu": "до ～"
+        },
+        {
+          "reading": "～と ～",
+          "kanjiForm": "",
+          "meaningRu": "и (соединительная частица служит для связи однородных именных членов предложения)"
+        },
+        {
+          "reading": "たいへんですね",
+          "kanjiForm": "大変ですね。",
+          "meaningRu": "Да, ужасно. (выражение сочувствия)"
+        },
+        {
+          "reading": "ばんごう",
+          "kanjiForm": "番号",
+          "meaningRu": "номер (телефона, квартиры и т.п.)"
+        },
+        {
+          "reading": "なんばん",
+          "kanjiForm": "何番",
+          "meaningRu": "какой номер"
+        },
+        {
+          "reading": "そちら",
+          "kanjiForm": "",
+          "meaningRu": "у вас (т.е. у собеседника, в месте нахождения собеседника при звонке в универмаг, музей, фирму и т.п.)"
+        },
+        {
+          "reading": "ニューヨーク",
+          "kanjiForm": "",
+          "meaningRu": "Нью-Йорк"
+        },
+        {
+          "reading": "ペキン",
+          "kanjiForm": "",
+          "meaningRu": "Пекин (北京)"
+        },
+        {
+          "reading": "ロサンゼルス",
+          "kanjiForm": "",
+          "meaningRu": "Лос-Анджелес"
+        },
+        {
+          "reading": "ロンドン",
+          "kanjiForm": "",
+          "meaningRu": "Лондон"
+        },
+        {
+          "reading": "あすか",
+          "kanjiForm": "",
+          "meaningRu": "вымышленное название ресторана"
+        },
+        {
+          "reading": "アップルぎんこう",
+          "kanjiForm": "アップル銀行",
+          "meaningRu": "вымышленное название банка"
+        },
+        {
+          "reading": "みどりとしょかん",
+          "kanjiForm": "みどり図書館",
+          "meaningRu": "вымышленное название библиотеки"
+        },
+        {
+          "reading": "やまとびじゅつかん",
+          "kanjiForm": "やまと美術館",
+          "meaningRu": "вымышленное название музея"
+        }
+      ]
+    },
+    {
+      "lesson": 5,
+      "words": [
+        {
+          "reading": "いきます",
+          "kanjiForm": "行きます",
+          "meaningRu": "идти"
+        },
+        {
+          "reading": "きます",
+          "kanjiForm": "来ます",
+          "meaningRu": "приходить"
+        },
+        {
+          "reading": "かえります",
+          "kanjiForm": "帰ります",
+          "meaningRu": "уходить домой, возвращаться"
+        },
+        {
+          "reading": "がっこう",
+          "kanjiForm": "学校",
+          "meaningRu": "школа"
+        },
+        {
+          "reading": "スーパー",
+          "kanjiForm": "",
+          "meaningRu": "супермаркет"
+        },
+        {
+          "reading": "えき",
+          "kanjiForm": "駅",
+          "meaningRu": "станция, вокзал"
+        },
+        {
+          "reading": "ひこうき",
+          "kanjiForm": "飛行機",
+          "meaningRu": "самолёт"
+        },
+        {
+          "reading": "ふね",
+          "kanjiForm": "船",
+          "meaningRu": "корабль"
+        },
+        {
+          "reading": "でんしゃ",
+          "kanjiForm": "電車",
+          "meaningRu": "поезд"
+        },
+        {
+          "reading": "ちかてつ",
+          "kanjiForm": "地下鉄",
+          "meaningRu": "метро"
+        },
+        {
+          "reading": "しんかんせん",
+          "kanjiForm": "新幹線",
+          "meaningRu": "скоростная железная дорога «Синкансэн»"
+        },
+        {
+          "reading": "バス",
+          "kanjiForm": "",
+          "meaningRu": "автобус"
+        },
+        {
+          "reading": "タクシー",
+          "kanjiForm": "",
+          "meaningRu": "такси"
+        },
+        {
+          "reading": "じてんしゃ",
+          "kanjiForm": "自転車",
+          "meaningRu": "велосипед"
+        },
+        {
+          "reading": "あるいて",
+          "kanjiForm": "歩いて",
+          "meaningRu": "пешком"
+        },
+        {
+          "reading": "ひと",
+          "kanjiForm": "人",
+          "meaningRu": "человек"
+        },
+        {
+          "reading": "ともだち",
+          "kanjiForm": "友達",
+          "meaningRu": "друг"
+        },
+        {
+          "reading": "かれ*",
+          "kanjiForm": "彼",
+          "meaningRu": "он, бойфренд, любовник"
+        },
+        {
+          "reading": "かのじょ",
+          "kanjiForm": "彼女",
+          "meaningRu": "она, гёрлфренд, любовница"
+        },
+        {
+          "reading": "かぞく",
+          "kanjiForm": "家族",
+          "meaningRu": "семья"
+        },
+        {
+          "reading": "ひとりで",
+          "kanjiForm": "一人で",
+          "meaningRu": "один, одинокий"
+        },
+        {
+          "reading": "せんしゅう",
+          "kanjiForm": "先週",
+          "meaningRu": "прошлая неделя"
+        },
+        {
+          "reading": "こんしゅう",
+          "kanjiForm": "今週",
+          "meaningRu": "эта (текущая) неделя"
+        },
+        {
+          "reading": "らいしゅう",
+          "kanjiForm": "来週",
+          "meaningRu": "следующая неделя"
+        },
+        {
+          "reading": "せんげつ",
+          "kanjiForm": "先月",
+          "meaningRu": "прошлый месяц"
+        },
+        {
+          "reading": "こんげつ*",
+          "kanjiForm": "今月",
+          "meaningRu": "этот (текущий) месяц"
+        },
+        {
+          "reading": "らいげつ",
+          "kanjiForm": "来月",
+          "meaningRu": "следующий месяц"
+        },
+        {
+          "reading": "きょねん",
+          "kanjiForm": "去年",
+          "meaningRu": "прошлый год"
+        },
+        {
+          "reading": "ことし*",
+          "kanjiForm": "",
+          "meaningRu": "этот (текущий) год"
+        },
+        {
+          "reading": "らいねん",
+          "kanjiForm": "来年",
+          "meaningRu": "следующий год"
+        },
+        {
+          "reading": "－ねん*",
+          "kanjiForm": "－年",
+          "meaningRu": "－ый (－ой, －ий) год"
+        },
+        {
+          "reading": "なんねん*",
+          "kanjiForm": "何年",
+          "meaningRu": "Какой год?"
+        },
+        {
+          "reading": "－がつ",
+          "kanjiForm": "－月",
+          "meaningRu": "месяц года (т.е. 1-ый, 2-ой месяц и т.д. → январь, февраль и т.д.)"
+        },
+        {
+          "reading": "なんがつ*",
+          "kanjiForm": "何月",
+          "meaningRu": "Какой месяц?"
+        },
+        {
+          "reading": "ついたち",
+          "kanjiForm": "１日",
+          "meaningRu": "первое число (месяца)"
+        },
+        {
+          "reading": "ふつか*",
+          "kanjiForm": "２日",
+          "meaningRu": "второе число"
+        },
+        {
+          "reading": "みっか",
+          "kanjiForm": "３日",
+          "meaningRu": "третье число"
+        },
+        {
+          "reading": "よっか*",
+          "kanjiForm": "４日",
+          "meaningRu": "четвёртое число"
+        },
+        {
+          "reading": "いつか*",
+          "kanjiForm": "５日",
+          "meaningRu": "пятое число"
+        },
+        {
+          "reading": "むいか",
+          "kanjiForm": "６日",
+          "meaningRu": "шестое число"
+        },
+        {
+          "reading": "なのか*",
+          "kanjiForm": "７日",
+          "meaningRu": "седьмое число"
+        },
+        {
+          "reading": "ようか*",
+          "kanjiForm": "８日",
+          "meaningRu": "восьмое число"
+        },
+        {
+          "reading": "ここのか",
+          "kanjiForm": "９日",
+          "meaningRu": "девятое число"
+        },
+        {
+          "reading": "とおか",
+          "kanjiForm": "10日",
+          "meaningRu": "десятое число"
+        },
+        {
+          "reading": "じゅうよっか",
+          "kanjiForm": "14日",
+          "meaningRu": "четырнадцатое число"
+        },
+        {
+          "reading": "はつか*",
+          "kanjiForm": "20日",
+          "meaningRu": "двадцатое число"
+        },
+        {
+          "reading": "にじゅうよっか*",
+          "kanjiForm": "24日",
+          "meaningRu": "двадцать четвёртое число"
+        },
+        {
+          "reading": "－にち",
+          "kanjiForm": "－日",
+          "meaningRu": "－е число, －дней"
+        },
+        {
+          "reading": "なんにち*",
+          "kanjiForm": "何日",
+          "meaningRu": "какое число (вопрос о дате) сколько дней (вопрос о сроке)"
+        },
+        {
+          "reading": "いつ",
+          "kanjiForm": "",
+          "meaningRu": "когда"
+        },
+        {
+          "reading": "たんじょうび",
+          "kanjiForm": "誕生日",
+          "meaningRu": "день рождения"
+        },
+        {
+          "reading": "そうですね。",
+          "kanjiForm": "",
+          "meaningRu": "Да, не так ли. / Да, вы правы."
+        },
+        {
+          "reading": "[どうも] ありがとうございました。",
+          "kanjiForm": "",
+          "meaningRu": "Большое спасибо!"
+        },
+        {
+          "reading": "どう いたしまして。",
+          "kanjiForm": "",
+          "meaningRu": "Не за что. / Не стоит благодарности. (В ответ на «Спасибо»)"
+        },
+        {
+          "reading": "－ばんせん",
+          "kanjiForm": "－番線",
+          "meaningRu": "платформа (путь) № －"
+        },
+        {
+          "reading": "つぎの",
+          "kanjiForm": "次の",
+          "meaningRu": "следующий"
+        },
+        {
+          "reading": "ふつう",
+          "kanjiForm": "普通",
+          "meaningRu": "обычный (со всеми остановками) поезд"
+        },
+        {
+          "reading": "きゅうこう*",
+          "kanjiForm": "急行*",
+          "meaningRu": "поезд-экспресс"
+        },
+        {
+          "reading": "とっきゅう*",
+          "kanjiForm": "特急*",
+          "meaningRu": "скорый поезд"
+        },
+        {
+          "reading": "こうしえん",
+          "kanjiForm": "甲子園",
+          "meaningRu": "г. Косиэн, город недалеко от Осака"
+        },
+        {
+          "reading": "おおさかじょう",
+          "kanjiForm": "大阪城",
+          "meaningRu": "Осакский замок"
+        }
+      ]
+    }
+  ]
+}
